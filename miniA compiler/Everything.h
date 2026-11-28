@@ -251,6 +251,9 @@ private:
         if (peek("[")) {
             lhs = parseMath();
         }
+        else if (peek("(")) {
+            lhs = parseFunctionCall();
+        }
         else {
             lhs = newNode("var", consume());
         }
@@ -258,6 +261,9 @@ private:
         node* rhs = nullptr;
         if (peek("[")) {
             rhs = parseMath();
+        }
+        else if (peek("(")) {
+            rhs = parseFunctionCall();
         }
         else {
             rhs = newNode("var", consume());
