@@ -127,7 +127,7 @@
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Everything.h" />
-    <ClInclude Include="main.a">
+    <ClInclude Include="testAProgram.a">
       <SubType>
       </SubType>
     </ClInclude>

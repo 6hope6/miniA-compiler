@@ -23,7 +23,7 @@
     <ClInclude Include="Everything.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="main.a">
+    <ClInclude Include="testAProgram.a">
       <Filter>Source Files</Filter>
     </ClInclude>
   </ItemGroup>
