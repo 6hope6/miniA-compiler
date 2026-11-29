@@ -3,7 +3,7 @@ fn setupHeap (  ) {
 	heapStart = 0x00010000 ;
 	newVar heapSize ;
 	heapSize = 0x8000 ;
-	( set heapStart [ heapSize - ( read 7 ) ] ) ;
+	( set heapStart [ heapSize - 8 ] ) ;
 	return 0 ;
 } 
 fn start ( ) {

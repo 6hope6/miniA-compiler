@@ -126,6 +126,7 @@
     <ClCompile Include="miniA compiler.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="ASTActions.h" />
     <ClInclude Include="Everything.h" />
     <ClInclude Include="testAProgram.a">
       <SubType>

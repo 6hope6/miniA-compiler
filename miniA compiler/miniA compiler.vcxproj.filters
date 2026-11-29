@@ -26,6 +26,9 @@
     <ClInclude Include="testAProgram.a">
       <Filter>Source Files</Filter>
     </ClInclude>
+    <ClInclude Include="ASTActions.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <None Include="build.ama">
